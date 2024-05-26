@@ -51,3 +51,8 @@ val saludoActor = system.actorOf(Props[SaludoActor], name = "saludoactor")
 // Enviamos un mensaje al actor
 saludoActor ! Saludo("¡Hola, mundo!")
 ```
+En este ejemplo, primero definimos un mensaje `Saludo` que nuestro actor puede recibir. Luego, definimos nuestro actor `SaludoActor`. Dentro del actor, definimos el método `receive`, que especifica cómo el actor debe responder a los diferentes mensajes que recibe.
+
+Después de definir el actor, se crea un sistema de actores. Los sistemas de actores son una forma de agrupar y organizar los actores en una aplicación.
+
+Finalmente, se crea una instancia del actor dentro del sistema de actores y se le envía un mensaje.
