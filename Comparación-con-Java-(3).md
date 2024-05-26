@@ -1,7 +1,7 @@
 ## Modelo de Concurrency
 
 ### Java
-Java utiliza un modelo de concurrencia basado en hilos, donde cada hilo representa una tarea que puede ejecutarse de manera concurrentet. Los hilos en Java son una abstracción de bajo nivel sobre los hilos del sistema operativo subyacente. Java proporciona una serie de mecanismos de sincronización a nivel de lenguaje, como bloques `synchronized` y métodos `wait`/`notify`, así como una biblioteca de utilidades de concurrencia rica y sofisticada en `java.util.concurrent`.
+Java utiliza un modelo de concurrencia basado en hilos, donde cada hilo representa una tarea que puede ejecutarse de manera concurrente, Los hilos en Java son una abstracción de bajo nivel sobre los hilos del sistema operativo subyacente. Java proporciona una serie de mecanismos de sincronización a nivel de lenguaje, como bloques `synchronized` y métodos `wait`/`notify`, así como una biblioteca de utilidades de concurrencia rica y sofisticada en `java.util.concurrent`.
 
 ### Scala
 Scala, por otro lado, ofrece un modelo de concurrencia basado en actores a través de la biblioteca Akka. Los actores son entidades que encapsulan estado y comportamiento, se comunican exclusivamente a través del intercambio de mensajes y procesan los mensajes recibidos secuencialmente. Esto evita la necesidad de bloqueos explícitos y facilita la escritura de sistemas concurrentes y distribuidos.
