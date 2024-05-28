@@ -76,7 +76,7 @@ object Main extends App {
 Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de las clases necesarias para trabajar con futuros (Future y Await) y se usa un contexto de ejecución global (global) para manejar la concurrencia, para la primera tarea tenemos que sumar los números del 1 al 5. para eso se define un Future que ejecuta una operación de suma dentro de un bloque FUTURE, la segunda tarea cumple una funcion y proceso similar, Se usa Await.result para bloquear y esperar el resultado de los Future, con una duración infinita (Duration.Inf). Los resultados se suman y se imprimen.
 
 
-## PUNTON EN COMUN
+## COMPARACION JAVA-SCALA
 
 - ExecutorService vs. Future Context:
 En Java, ExecutorService se usa para manejar la ejecución de hilos.
