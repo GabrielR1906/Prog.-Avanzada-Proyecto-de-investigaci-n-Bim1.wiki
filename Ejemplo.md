@@ -78,14 +78,14 @@ Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de
 
 ## PUNTON EN COMUN
 
--ExecutorService vs. Future Context:
+- ExecutorService vs. Future Context:
 En Java, ExecutorService se usa para manejar la ejecución de hilos.
 En Scala, se usa un contexto de ejecución global (ExecutionContext.Implicits.global).
 
--Definición de tareas:
+- Definición de tareas:
 En Java, las tareas se definen usando expresiones lambda.
 En Scala, las tareas se definen usando bloques de Future.
 
--Sincronización de resultados:
+- Sincronización de resultados:
 En Java, se usan Future.get() para obtener resultados.
 En Scala, se usa Await.result para obtener resultados.
