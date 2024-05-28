@@ -1,7 +1,6 @@
-# JAVA
+## JAVA
 
-`
-
+```
   import java.util.concurrent.*;
 
   public class Main {
@@ -35,13 +34,16 @@
         executor.shutdown(); // Cierra el ExecutorService
     }
 }
-`
-## EXPLICACION
+```
+
+### EXPLICACION
 - Este codigo funciona de la siguiente manera: Se define la clase principal Main y el método main. Se crea un ExecutorService con un pool de 2 hilos utilizando Executors.newFixedThreadPool(2), Se define una tarea con una expresión lambda que se envía al executor usando submit(), lo que devuelve un Future<Integer>. el segundo proceso es muy similar, los resultados de las tareas se obtienen utilizando get() sobre los Future, que bloquea hasta que las tareas se completen. Los resultados se suman y se imprimen, Finalmente, se cierra el ExecutorService con shutdown()
 
-# SCALA
 
-`import scala.concurrent.{Future, Await}
+## SCALA
+
+```
+import scala.concurrent.{Future, Await}
 import scala.concurrent.ExecutionContext.Implicits.global
 import scala.concurrent.duration._
 
@@ -69,23 +71,16 @@ object Main extends App {
   // Obtiene los resultados de las tareas y los suma
   val totalSum = Await.result(future1, Duration.Inf) + Await.result(future2, Duration.Inf)
   println("La suma total es " + totalSum)
-}`
+}
+```
 
-## EXPLICACION
+### EXPLICACION
 
 Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de las clases necesarias para trabajar con futuros (Future y Await) y se usa un contexto de ejecución global (global) para manejar la concurrencia, para la primera tarea tenemos que sumar los números del 1 al 5. para eso se define un Future que ejecuta una operación de suma dentro de un bloque FUTURE, la segunda tarea cumple una funcion y proceso similar, Se usa Await.result para bloquear y esperar el resultado de los Future, con una duración infinita (Duration.Inf). Los resultados se suman y se imprimen.
 
 
 ## COMPARACION JAVA-SCALA
 
-- ExecutorService vs. Future Context:
-En Java, ExecutorService se usa para manejar la ejecución de hilos.
-En Scala, se usa un contexto de ejecución global (ExecutionContext.Implicits.global).
+En Java se envía una tarea al ExecutorService utilizando el método submit(). Esta tarea es una lambda que calcula la suma de una serie de números. El método submit() devuelve un Future que se puede utilizar para obtener el resultado de la tarea una vez que se completa.
 
-- Definición de tareas:
-En Java, las tareas se definen usando expresiones lambda.
-En Scala, las tareas se definen usando bloques de Future.
-
-- Sincronización de resultados:
-En Java, se usan Future.get() para obtener resultados.
-En Scala, se usa Await.result para obtener resultados.
+En Scala, se crea un Future que representa una tarea que se ejecuta en paralelo. Esta tarea es una lambda que calcula la suma de una serie de números. No se necesita un ExecutorService como en Java, ya que el Future se encarga de la ejecución de la tarea.
