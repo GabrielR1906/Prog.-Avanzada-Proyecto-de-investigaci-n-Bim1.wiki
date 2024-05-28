@@ -81,6 +81,4 @@ Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de
 
 ## COMPARACION JAVA-SCALA
 
-En Java se envía una tarea al ExecutorService utilizando el método submit(). Esta tarea es una lambda que calcula la suma de una serie de números. El método submit() devuelve un Future que se puede utilizar para obtener el resultado de la tarea una vez que se completa.
-
 En Scala, se crea un Future que representa una tarea que se ejecuta en paralelo. Esta tarea es una lambda que calcula la suma de una serie de números. No se necesita un ExecutorService como en Java, ya que el Future se encarga de la ejecución de la tarea.
