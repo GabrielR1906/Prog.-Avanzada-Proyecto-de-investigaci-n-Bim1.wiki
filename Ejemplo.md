@@ -70,3 +70,22 @@ object Main extends App {
   val totalSum = Await.result(future1, Duration.Inf) + Await.result(future2, Duration.Inf)
   println("La suma total es " + totalSum)
 }`
+
+## EXPLICACION
+
+Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de las clases necesarias para trabajar con futuros (Future y Await) y se usa un contexto de ejecución global (global) para manejar la concurrencia, para la primera tarea tenemos que sumar los números del 1 al 5. para eso se define un Future que ejecuta una operación de suma dentro de un bloque FUTURE, la segunda tarea cumple una funcion y proceso similar, Se usa Await.result para bloquear y esperar el resultado de los Future, con una duración infinita (Duration.Inf). Los resultados se suman y se imprimen.
+
+
+## PUNTON EN COMUN
+
+-ExecutorService vs. Future Context:
+En Java, ExecutorService se usa para manejar la ejecución de hilos.
+En Scala, se usa un contexto de ejecución global (ExecutionContext.Implicits.global).
+
+-Definición de tareas:
+En Java, las tareas se definen usando expresiones lambda.
+En Scala, las tareas se definen usando bloques de Future.
+
+-Sincronización de resultados:
+En Java, se usan Future.get() para obtener resultados.
+En Scala, se usa Await.result para obtener resultados.
