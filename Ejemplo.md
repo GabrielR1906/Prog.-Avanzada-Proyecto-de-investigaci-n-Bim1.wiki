@@ -37,7 +37,7 @@
 }
 `
 ## EXPLICACION
-# Este codigo funciona de la siguiente manera: Se define la clase principal Main y el método main. Se crea un ExecutorService con un pool de 2 hilos utilizando Executors.newFixedThreadPool(2), Se define una tarea con una expresión lambda que se envía al executor usando submit(), lo que devuelve un Future<Integer>. el segundo proceso es muy similar, los resultados de las tareas se obtienen utilizando get() sobre los Future, que bloquea hasta que las tareas se completen. Los resultados se suman y se imprimen, Finalmente, se cierra el ExecutorService con shutdown()
+- Este codigo funciona de la siguiente manera: Se define la clase principal Main y el método main. Se crea un ExecutorService con un pool de 2 hilos utilizando Executors.newFixedThreadPool(2), Se define una tarea con una expresión lambda que se envía al executor usando submit(), lo que devuelve un Future<Integer>. el segundo proceso es muy similar, los resultados de las tareas se obtienen utilizando get() sobre los Future, que bloquea hasta que las tareas se completen. Los resultados se suman y se imprimen, Finalmente, se cierra el ExecutorService con shutdown()
 
 # SCALA
 
