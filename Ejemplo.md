@@ -79,6 +79,6 @@ object Main extends App {
 Para el funcionamiento de este codigo tenemos que tomar en cuenta los imports de las clases necesarias para trabajar con futuros (Future y Await) y se usa un contexto de ejecución global (global) para manejar la concurrencia, para la primera tarea tenemos que sumar los números del 1 al 5. para eso se define un Future que ejecuta una operación de suma dentro de un bloque FUTURE, la segunda tarea cumple una funcion y proceso similar, Se usa Await.result para bloquear y esperar el resultado de los Future, con una duración infinita (Duration.Inf). Los resultados se suman y se imprimen.
 
 
-## COMPARACION JAVA-SCALA
+## COMPARACION JAVA - SCALA
 
 En Scala, se crea un Future que representa una tarea que se ejecuta en paralelo. Esta tarea es una lambda que calcula la suma de una serie de números. No se necesita un ExecutorService como en Java, ya que el Future se encarga de la ejecución de la tarea.
